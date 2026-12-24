@@ -60,9 +60,9 @@ Instead of training a model to read an entire 4-character string at once, the pi
 │   ├── generated_captcha_images.zip             # Zipped raw 4-character CAPTCHA images
 │   └── extracted_letter_images.zip              # Zipped segmented single-character crops
 ├── src_code/
-│   ├── extract_single_letters_from_captcha.py   # Step 1: OpenCV contour extraction
-│   ├── train_model.py                           # Step 2: Keras CNN definition & training
-│   └── solve_captcha_with_model.py              # Step 3: End-to-end inference & Gradio UI
+│   ├── Extract_Images.py   # Step 1: OpenCV contour extraction
+│   ├── Model_training.py                           # Step 2: Keras CNN definition & training
+│   └── Model_viewer.py              # Step 3: End-to-end inference & Gradio UI
 ├── captcha_model.hdf5                           # Trained Keras model weights
 ├── model_labels.dat                             # Saved LabelBinarizer class mappings
 ├── requirements.txt
